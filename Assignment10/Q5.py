@@ -1,4 +1,4 @@
-def Even(No):
+def Odd(No):
     result = []
 
     for i in range(1,No+1):
@@ -10,7 +10,7 @@ def Even(No):
 def main():
     num = int(input("Enter a Number : "))
 
-    Ans = Even(num)
+    Ans = Odd(num)
 
     print("This list of even numbers till input given is :",Ans)
 
