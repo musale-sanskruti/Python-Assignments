@@ -12,7 +12,7 @@ def main():
 
     Ans = Odd(num)
 
-    print("This list of even numbers till input given is :",Ans)
+    print("This list of odd numbers till input given is :",Ans)
 
 if __name__ == "__main__":
     main()
